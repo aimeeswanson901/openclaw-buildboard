@@ -1,0 +1,20 @@
+{
+  "id": "buildboard",
+  "name": "BuildBoard",
+  "version": "0.1.0",
+  "description": "Project/task management dashboard for software development.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "dataFile": {
+        "type": "string",
+        "description": "Path to JSON storage file",
+        "default": "~/.openclaw/buildboard/data.json"
+      }
+    }
+  },
+  "uiHints": {
+    "dataFile": { "label": "Data file", "placeholder": "~/.openclaw/buildboard/data.json" }
+  }
+}
